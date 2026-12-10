@@ -1656,7 +1656,7 @@ const APP_VERSION = 'v5.0.4-mobile.2';
 const SUBSCRIBE_URL = 'https://script.google.com/macros/s/AKfycby3ezeiOXiQ-U37nWhhNd3m-s4BLLgiZ6gXzaofBucYlfsODc5yZcp5Erfr-E9LciOB/exec';
 const PDF_LIB_URL = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
 const DATA_OWNER = 'the Saṅkalpam Generator app';
-const DATA_CONTACT = String.fromCharCode(115,110,118,97,115,49,51,50,64,103,109,97,105,108,46,99,111,109);   // snvas132@gmail.com
+const DATA_CONTACT = String.fromCharCode(102,101,101,100,98,97,99,107,64,115,97,110,107,97,108,112,97,109,46,108,105,118,101);   // feedback@sankalpam.live
 const DEVELOPER = 'Saṅkalpam Generator';
 const COPYRIGHT = '© 2026 Saṅkalpam Generator';
 function getPanchangaNote() {
@@ -2434,7 +2434,7 @@ function init() {
     if (t.id === 't-mgotraNK' || t.id === 't-mgotra') $('t-mgotra').classList.remove('invalid'); if (t.type === 'checkbox' && t.parentElement) t.parentElement.classList.remove('invalid'); }));
   a2hsSetup();
   if (SUBSCRIBE_URL) {
-    $('subCard').classList.remove('hide'); $('subOwner').textContent = DATA_OWNER; $('subContact').textContent = DATA_CONTACT;
+    $('subCard').classList.remove('hide'); $('subOwner').textContent = DATA_OWNER; { const a = document.createElement('a'); a.href = 'mailto:' + DATA_CONTACT; a.textContent = DATA_CONTACT; $('subContact').replaceChildren(a); }
     $('subMode').addEventListener('change', () => $('subTimeBox').classList.toggle('hide', $('subMode').value !== 'time'));
     $('subBtn').addEventListener('click', subscribe);
   }
